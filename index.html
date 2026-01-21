@@ -883,6 +883,21 @@
                             <div class="playbook-name">Scoping Questions</div>
                             <div class="playbook-desc">Questions to answer before starting</div>
                         </div>
+                        <div class="playbook-card" onclick="openPlaybook('success-criteria')">
+                            <div class="playbook-icon">✅</div>
+                            <div class="playbook-name">Success Criteria</div>
+                            <div class="playbook-desc">Define success and kill criteria</div>
+                        </div>
+                        <div class="playbook-card" onclick="openPlaybook('finance')">
+                            <div class="playbook-icon">💰</div>
+                            <div class="playbook-name">Finance Playbook</div>
+                            <div class="playbook-desc">Thresholds, costs, pricing pre-work</div>
+                        </div>
+                        <div class="playbook-card" onclick="openPlaybook('legal')">
+                            <div class="playbook-icon">⚖️</div>
+                            <div class="playbook-name">Legal Playbook</div>
+                            <div class="playbook-desc">Contracts, data, IP considerations</div>
+                        </div>
                         <div class="playbook-card" onclick="openPlaybook('dashboard')">
                             <div class="playbook-icon">📊</div>
                             <div class="playbook-name">Dashboard Setup</div>
@@ -1158,6 +1173,11 @@
                             <div class="playbook-icon">✅</div>
                             <div class="playbook-name">Checkpoint Evaluation</div>
                             <div class="playbook-desc">Assessment template for each checkpoint</div>
+                        </div>
+                        <div class="playbook-card" onclick="openPlaybook('partner-health')">
+                            <div class="playbook-icon">💚</div>
+                            <div class="playbook-name">Partner Health Monitoring</div>
+                            <div class="playbook-desc">Track engagement, intervene early</div>
                         </div>
                     </div>
                 </div>
@@ -1661,6 +1681,252 @@ Thank you for being a design partner.
                         <li>Get partner approval</li>
                         <li>Publish and share with Sales</li>
                     </ol>
+
+                    <h3>Case Study Template</h3>
+                    <pre>
+**[Company Name]**
+
+Challenge:
+[2-3 sentences on what they were trying to solve]
+
+Solution:
+[How they used the product]
+
+Results:
+- [Metric 1]: X% improvement
+- [Metric 2]: Y hours saved
+- [Quote from customer]
+
+"[Testimonial quote]" - [Name], [Title]
+                    </pre>
+
+                    <h3>Tips</h3>
+                    <ul>
+                        <li>Get written approval before publishing</li>
+                        <li>Offer to let them review final version</li>
+                        <li>Ask if they're willing to be a reference call</li>
+                        <li>Thank them with a small gift (swag, extra credits)</li>
+                    </ul>
+                `
+            },
+            'finance': {
+                title: 'Finance Playbook',
+                content: `
+                    <h3>Pre-Programme: Get Alignment</h3>
+                    <p>Before starting any design programme, get Finance sign-off on:</p>
+
+                    <h3>1. "Worth Our Time" Thresholds</h3>
+                    <table>
+                        <thead>
+                            <tr><th>Metric</th><th>Minimum Threshold</th></tr>
+                        </thead>
+                        <tbody>
+                            <tr><td>Partners who would pay</td><td>3 of 5-8 (>50%)</td></tr>
+                            <tr><td>Projected ARR if launched</td><td>$XXXk in Year 1</td></tr>
+                            <tr><td>Engineering investment cap</td><td>X person-months</td></tr>
+                            <tr><td>Break-even timeline</td><td>Within X months of launch</td></tr>
+                        </tbody>
+                    </table>
+
+                    <h3>2. Programme Costs to Track</h3>
+                    <ul>
+                        <li><strong>People time:</strong> PM, Eng, Solutions hours</li>
+                        <li><strong>Infrastructure:</strong> Compute, storage for partners</li>
+                        <li><strong>Credits given:</strong> Free usage during programme</li>
+                        <li><strong>Opportunity cost:</strong> What else could team be building?</li>
+                    </ul>
+
+                    <h3>3. Pricing Pre-Work</h3>
+                    <p>Before programme ends, have Finance prepare:</p>
+                    <ul>
+                        <li>Draft pricing tiers (if different from core product)</li>
+                        <li>Discount structure for design partners</li>
+                        <li>Contract terms for beta → paid conversion</li>
+                    </ul>
+
+                    <h3>4. Go/No-Go Financial Criteria</h3>
+                    <pre>
+GO if:
+- Projected Y1 ARR > $XXXk
+- Gross margin > XX%
+- Payback period < X months
+- Partners willing to sign contracts
+
+NO-GO if:
+- <3 partners would pay
+- Requires dedicated team with no clear ROI
+- Cannibalises existing revenue
+                    </pre>
+
+                    <h3>Templates to Request from Finance</h3>
+                    <ul>
+                        <li>Design programme budget template</li>
+                        <li>ROI calculator for new products</li>
+                        <li>Pricing approval checklist</li>
+                    </ul>
+                `
+            },
+            'legal': {
+                title: 'Legal Playbook',
+                content: `
+                    <h3>Before Recruiting Partners</h3>
+                    <p>Get Legal to prepare or approve:</p>
+
+                    <h3>1. Design Partner Agreement</h3>
+                    <p>Key clauses to include:</p>
+                    <table>
+                        <thead>
+                            <tr><th>Clause</th><th>What It Covers</th></tr>
+                        </thead>
+                        <tbody>
+                            <tr><td>Programme term</td><td>12 weeks, with option to extend</td></tr>
+                            <tr><td>No commitment to launch</td><td>Product may be discontinued</td></tr>
+                            <tr><td>Pricing transition</td><td>Move to standard pricing if launched</td></tr>
+                            <tr><td>Exit clause</td><td>Either party can exit with 7 days notice</td></tr>
+                            <tr><td>Confidentiality</td><td>Both parties keep programme details private</td></tr>
+                            <tr><td>Feedback ownership</td><td>Feedback becomes company IP</td></tr>
+                            <tr><td>No SLA</td><td>Beta product, no uptime guarantees</td></tr>
+                        </tbody>
+                    </table>
+
+                    <h3>2. Data & Privacy</h3>
+                    <ul>
+                        <li><strong>Data processing:</strong> What data will you access?</li>
+                        <li><strong>Data location:</strong> Where is it stored? (EU matters)</li>
+                        <li><strong>Log sharing:</strong> If on-premise, get consent for log sharing</li>
+                        <li><strong>GDPR/CCPA:</strong> Update DPA if needed</li>
+                    </ul>
+
+                    <h3>3. Case Study & PR Rights</h3>
+                    <p>Include in agreement or get separate approval for:</p>
+                    <ul>
+                        <li>Using company name in case studies</li>
+                        <li>Quoting employees</li>
+                        <li>Logo usage</li>
+                        <li>Reference calls with prospects</li>
+                    </ul>
+
+                    <h3>4. IP Considerations</h3>
+                    <ul>
+                        <li>Any custom work remains your IP</li>
+                        <li>Partner can't claim ownership of features they requested</li>
+                        <li>Open source considerations if applicable</li>
+                    </ul>
+
+                    <h3>Fast-Track Checklist</h3>
+                    <pre>
+□ Design Partner Agreement template approved
+□ Data processing terms clear
+□ Case study consent clause included
+□ No SLA disclaimer included
+□ Exit clause for both parties
+□ Pricing transition terms defined
+                    </pre>
+
+                    <h3>Red Flags to Escalate</h3>
+                    <ul>
+                        <li>Partner wants indemnification</li>
+                        <li>Partner wants exclusivity</li>
+                        <li>Partner wants to own custom features</li>
+                        <li>Regulated industry (healthcare, finance) - extra review</li>
+                    </ul>
+                `
+            },
+            'success-criteria': {
+                title: 'Success Criteria Playbook',
+                content: `
+                    <h3>Define Before You Start</h3>
+                    <p>Every programme needs clear success and kill criteria set upfront.</p>
+
+                    <h3>Success Criteria Template</h3>
+                    <table>
+                        <thead>
+                            <tr><th>Metric</th><th>Target</th><th>How to Measure</th></tr>
+                        </thead>
+                        <tbody>
+                            <tr><td>Active partners</td><td>5+ of 8 enrolled</td><td>Used product in last 7 days</td></tr>
+                            <tr><td>Would pay</td><td>4+ partners</td><td>Direct ask in check-in</td></tr>
+                            <tr><td>Feature validation</td><td>3+ using core feature weekly</td><td>Usage analytics</td></tr>
+                            <tr><td>NPS/Satisfaction</td><td>8+ average</td><td>Survey at Week 6, 12</td></tr>
+                            <tr><td>Referenceable</td><td>2+ willing</td><td>Ask at Week 12</td></tr>
+                        </tbody>
+                    </table>
+
+                    <h3>Kill Criteria Template</h3>
+                    <p>Agree to kill the programme early if:</p>
+                    <ul>
+                        <li><strong>Week 3:</strong> Fewer than 3 partners actively engaged</li>
+                        <li><strong>Week 6:</strong> No partner says they'd pay</li>
+                        <li><strong>Week 9:</strong> Core feature unused by majority</li>
+                        <li><strong>Any time:</strong> Critical blocker with no viable fix</li>
+                    </ul>
+
+                    <h3>How to Validate "Would Pay"</h3>
+                    <p>Don't just ask "would you pay?" - that's too easy to say yes to.</p>
+                    <ul>
+                        <li><strong>Better:</strong> "If this cost $X/month, would you budget for it?"</li>
+                        <li><strong>Best:</strong> "Can you get budget approval for this in Q2?"</li>
+                        <li><strong>Ideal:</strong> "Would you sign a contract today at $X?"</li>
+                    </ul>
+
+                    <h3>Engagement Scoring</h3>
+                    <table>
+                        <thead>
+                            <tr><th>Level</th><th>Signals</th></tr>
+                        </thead>
+                        <tbody>
+                            <tr><td>High</td><td>Weekly usage, proactive Slack, attends calls, gives detailed feedback</td></tr>
+                            <tr><td>Medium</td><td>Uses product, responds to pings, joins some calls</td></tr>
+                            <tr><td>Low</td><td>Signed up but rarely uses, slow to respond, misses calls</td></tr>
+                            <tr><td>Churned</td><td>No activity for 2+ weeks, unresponsive</td></tr>
+                        </tbody>
+                    </table>
+                `
+            },
+            'partner-health': {
+                title: 'Partner Health Monitoring',
+                content: `
+                    <h3>Weekly Health Check</h3>
+                    <p>For each partner, track:</p>
+
+                    <table>
+                        <thead>
+                            <tr><th>Signal</th><th>Green</th><th>Yellow</th><th>Red</th></tr>
+                        </thead>
+                        <tbody>
+                            <tr><td>Last active</td><td>Within 3 days</td><td>4-7 days</td><td>7+ days</td></tr>
+                            <tr><td>Slack responsiveness</td><td>Same day</td><td>1-2 days</td><td>3+ days</td></tr>
+                            <tr><td>Call attendance</td><td>Attends all</td><td>Misses 1</td><td>Misses 2+</td></tr>
+                            <tr><td>Feedback quality</td><td>Detailed, specific</td><td>Brief but useful</td><td>None/vague</td></tr>
+                            <tr><td>Feature adoption</td><td>Using core features</td><td>Basic usage only</td><td>Not using</td></tr>
+                        </tbody>
+                    </table>
+
+                    <h3>Intervention Playbook</h3>
+
+                    <h4>Yellow Partner (showing warning signs)</h4>
+                    <ol>
+                        <li>Day 1: Friendly Slack ping - "How's it going?"</li>
+                        <li>Day 3: Offer a quick call - "Want to walk through anything?"</li>
+                        <li>Day 5: Direct ask - "Is something blocking you?"</li>
+                    </ol>
+
+                    <h4>Red Partner (at risk of churning)</h4>
+                    <ol>
+                        <li>Immediate: Personal call from DRI</li>
+                        <li>Ask directly: "Is this still useful? Be honest."</li>
+                        <li>If blockers: Prioritise fixing them</li>
+                        <li>If not a fit: Thank them and off-board gracefully</li>
+                    </ol>
+
+                    <h3>Off-boarding a Partner Mid-Programme</h3>
+                    <p>Sometimes it's not a fit. That's OK. Handle it well:</p>
+                    <ul>
+                        <li>Thank them for their time</li>
+                        <li>Ask what we could have done better</li>
+                        <li>Let them keep any credits</li>
+                        <li>Leave door open for future</li>
+                    </ul>
                 `
             }
         };
